@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$title$</title>
+  <style>
+    body {
+      background-colour: #FAF9F6;
+      color: #2C2C2C;
+      max-width: 650px;
+      margin: 4rem auto;
+      padding: 0 1.5rem;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid #E2E0D8;
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .site-title {
+      font-size: 1.5rem;
+      font-weight: normal;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+
+    .site-subtitle {
+      font-size: 0.9rem;
+      color: #66645E;
+      margin: 0.25rem 0 0 0;
+      font-style: italic;
+    }
+
+    nav a {
+      margin-left: 1.25rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.9rem;
+      color: #55534E;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #111;
+      text-decoration: underline;
+    }
+
+    h2 {
+      font-weight: normal;
+      font-size: 1.25rem;
+      margin-top: 2rem;
+      color: #1A1A1A;
+    }
+
+    main a {
+      color: #1D5B8C;
+      text-decoration: none;
+      border-bottom: 1px solid #B8CEDE;
+    }
+
+    main a:hover {
+      border-bottom-color: #1D5B8C;
+    }
+  </style>
+  $if(math)$
+    $math$
+  $endif$
+</head>
+<body>
+  <header>
+    <nav style="margin-bottom: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">
+      <a href="/index.html">Home</a>
+    </nav>
+    <h1>$title$</h1>
+    $if(date)$<p class="author">$date$</p>$endif$
+  </header>
+
+  <main>
+    $body$
+  </main>
+</body>
+</html>
+
