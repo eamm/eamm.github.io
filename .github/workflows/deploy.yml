@@ -25,7 +25,7 @@ jobs:
       - name: Build site
         run: |
           mkdir -p public
-          pandoc index.tex --standalone --template=template.html -o index.html
+          pandoc index.tex --standalone --template=template.html -o public/index.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
