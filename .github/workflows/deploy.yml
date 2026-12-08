@@ -33,7 +33,7 @@ jobs:
         run: |
            ./build.sh
            ls -lh public/index.html
-           head -n 20 public/index.html
+           cat public/index.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
