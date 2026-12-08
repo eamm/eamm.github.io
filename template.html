@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>$title$</title>
+  <title>First Page</title>
   <style>
     body {
-      background-colour: #FAF9F6;
+      background-color: #FAF9F6;
       color: #2C2C2C;
       max-width: 650px;
       margin: 4rem auto;
@@ -29,13 +29,6 @@
       font-weight: normal;
       letter-spacing: -0.01em;
       margin: 0;
-    }
-
-    .site-subtitle {
-      font-size: 0.9rem;
-      color: #66645E;
-      margin: 0.25rem 0 0 0;
-      font-style: italic;
     }
 
     nav a {
@@ -68,22 +61,28 @@
       border-bottom-color: #1D5B8C;
     }
   </style>
-  $if(math)$
-    $math$
-  $endif$
 </head>
 <body>
   <header>
-    <nav style="margin-bottom: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">
-      <a href="/public/index.html">Home</a>
+    <h1 class="site-title">First Page</h1>
+    <nav>
+      <a href="/">Home</a>
     </nav>
-    <h1>$title$</h1>
-    $if(date)$<p class="author">$date$</p>$endif$
   </header>
 
   <main>
-    $body$
+    <h2 id="hello-world">Hello, world</h2>
+    <p>Hello, world. Welcome to my personal blog. This is still
+    experimental for now, and basically just for fun.<br />
+    I was curious about how laborious it would be to create a personal
+    website, and after seeing a few computer science friends do it, I
+    was inspired to do the same.</p>
+
+    <h2 id="topics">Topics</h2>
+    <p>What am I going to write about on this site? I haven’t decided
+    yet. There is still also the very distinct possibility that I’ll
+    lose interest in this quickly, and this won’t go any further than a
+    couple of LaTeX pages that I’ve compiled into HTML.</p>
   </main>
 </body>
 </html>
-
