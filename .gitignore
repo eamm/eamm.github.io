@@ -1,6 +1,7 @@
 # HTML previews
 *.html
 !template.html
+!index.html
 
 # Build output directory
 public/
